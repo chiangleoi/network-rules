@@ -2,3 +2,29 @@ DOMAIN-SUFFIX,feishu.cn
 DOMAIN-SUFFIX,agibot.com
 DOMAIN-SUFFIX,huilianyi.com
 DOMAIN-SUFFIX,feishucdn.com
+
+# 汇联易商旅
+DOMAIN-SUFFIX,heliosbooking.com
+
+# 机票与酒店预设 · 携程
+DOMAIN-SUFFIX,ctrip.com
+DOMAIN-SUFFIX,c-ctrip.com
+DOMAIN-SUFFIX,tripcdn.cn
+
+# 高德地图、定位及地图资源
+DOMAIN,webapi.amap.com
+DOMAIN,restapi.amap.com
+DOMAIN,apilocate.amap.com
+DOMAIN,m.amap.com
+DOMAIN,map.amap.com
+DOMAIN,a.amap.com
+DOMAIN,wprd01.is.autonavi.com
+DOMAIN,wprd02.is.autonavi.com
+DOMAIN,wprd03.is.autonavi.com
+DOMAIN,wprd04.is.autonavi.com
+
+# 滴滴企业用车
+DOMAIN-SUFFIX,didichuxing.com
+DOMAIN-SUFFIX,xiaojukeji.com
+DOMAIN-SUFFIX,didistatic.com
+DOMAIN-SUFFIX,udache.com
