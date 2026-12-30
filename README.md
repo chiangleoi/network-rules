@@ -1,6 +1,6 @@
 # 两端共用的直连规则
 
-将这四个文件放在公开仓库 network-rules 的 main 分支根目录。模板已配置为 chiangleoi/network-rules。只有 direct.list 需要持续维护。公开文件会展示域名，内部主机名可单独写在设备本地。花云节点订阅留在客户端。
+只有 direct.list 需要持续维护。公开文件会展示域名，内部主机名可单独写在设备本地。花云节点订阅留在客户端。
 
 ## 添加域名
 
@@ -8,7 +8,13 @@
 
 ## Shadowrocket
 
-全局路由选“配置”。将 shadowrocket.txt 的两行放在当前配置 [Rule] 最前面，已有的同一条秋风规则移动到第二行即可。若另有同类秋风模块，停用重复模块。保存后更新远程规则集。此文件是片段，不能替换整份配置。
+在「配置 → 模块 → 添加模块」中粘贴以下地址，下载并启用「个人直连与秋风去广告」。全局路由选「配置」。
+
+```text
+https://raw.githubusercontent.com/chiangleoi/network-rules/main/shadowrocket.module
+```
+
+确认两份远程规则集已加载后，停用之前单独添加的同一份秋风规则或模块，避免重复匹配。模块先匹配个人直连名单，再匹配秋风广告名单。其余请求继续使用原配置。shadowrocket.txt 供手动配置时使用，安装模块后无需再添加。
 
 ## Clash Verge Rev
 
