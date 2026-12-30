@@ -1,0 +1,2 @@
+RULE-SET,https://raw.githubusercontent.com/chiangleoi/network-rules/main/direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET-Only.Ads.list,REJECT
