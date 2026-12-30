@@ -1,0 +1,7 @@
+#!name=个人直连与秋风去广告
+#!desc=优先直连个人名单，再拦截秋风 Only.Ads 广告请求
+#!homepage=https://github.com/chiangleoi/network-rules
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/chiangleoi/network-rules/main/direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET-Only.Ads.list,REJECT
