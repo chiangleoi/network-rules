@@ -1,0 +1,2 @@
+# 每行一个域名规则。下方保留域名用于避免空规则集，添加首条规则时可替换。
+DOMAIN,placeholder.invalid
