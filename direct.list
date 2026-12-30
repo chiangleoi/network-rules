@@ -32,3 +32,6 @@ DOMAIN-SUFFIX,udache.com
 # 美餐
 DOMAIN-SUFFIX,meican.com
 DOMAIN-SUFFIX,meicanstatic.com
+
+# 小黑盒
+DOMAIN-SUFFIX,xiaoheihe.cn
